@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My AI Toolbox</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7fa;
+            text-align: center;
+            padding: 40px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 20px auto;
+            width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        a {
+            display: inline-block;
+            margin-top: 10px;
+            text-decoration: none;
+            color: white;
+            background: #4f46e5;
+            padding: 10px 15px;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🤖 My AI Toolbox</h1>
+    <p>AI tools for learning & teaching</p>
+
+    <div class="card">
+        <h2>POE AI Bot</h2>
+        <p>Chat with my custom AI bot</p>
+        <a href="https://poe.com/preview/vXROiXBxwqmY7A6OHh6b" target="_blank">
+            Start Chat
+        </a>
+    </div>
+
+</body>
+</html>
